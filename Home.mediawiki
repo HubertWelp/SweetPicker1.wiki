@@ -6,13 +6,18 @@ Als Formatierung der Schrift sollte einheitlich MediaWiki Syntax verwendet werde
 [https://www.mediawiki.org/wiki/Help:Formatting/de Formatierungshilfe]
 
 =Grundgedanke=
+
 [[https://github.com/bjoekeldude/SweetPicker/blob/master/Dokumentation/Soft%20Grundgedanke%20Struc.JPG]]
 =MQTT=
+
 [https://github.com/mqtt/mqtt.github.io/wiki]
 
 [https://www.baldengineer.com/mqtt-introduction.html MQTT]
+
 =Git und GitHub=
+
 ==Git Installatio==
+
 # Download von Git über Anbieter Seite
 #* Link zum Download [https://git-scm.com/download/win Git 2.10.2 64-Bit]
 # Installations exe ausführen und mit auf Installationpfad gehen und nach belieben wählen
@@ -23,7 +28,9 @@ Als Formatierung der Schrift sollte einheitlich MediaWiki Syntax verwendet werde
 # Terminal emulator beim Standert belassen und fortfahren
 # Extra options  beim Standert belassen und fortfahren
 ''Dauer in etwa 3 min.''
+
 ==Git Bedienung==
+
 ;Git Standert Befehle
 * Zugriff auf einen Ordner/Laufwerkt
 ** <code> cd <Pfad></code> <br \>
@@ -61,7 +68,7 @@ Als Formatierung der Schrift sollte einheitlich MediaWiki Syntax verwendet werde
 * Letzte Änderung rückgänig machen
 ** <code> git revert HEAD </code> <br \>
 * Einen Add aus der Push Liste entfernen
-** <code> git rm --cashed <Name des adds> </code> <br \>
+** <code> git rm --cached <Name des adds> </code> <br \>
 
 ''Die < ... > sowie der Inhalt werden durch Bedürfnisse des Nutezers ersetzt.''
 
