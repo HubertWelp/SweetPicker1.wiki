@@ -9,3 +9,8 @@
 ** [[NAO Interface]]
 ** [[Auswertung der Übergabewerte]]
 ** [[Actions]]
+# Tools
+* [[Git]]
+* [[OpenCV]]
+* [[Qt]]
+* [[JSON]]
