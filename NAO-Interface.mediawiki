@@ -1,2 +1,36 @@
-Der Nao ist über WLAN ins Netzwerk eingebunden. Der [[Raspberry PI]] stellt dabei den WLAN-AP dar und hostet einen [[MQTT]] Broker.
-Der 
+Der NAO ist über WLAN ins Netzwerk eingebunden. Der [[Raspberry PI]] stellt dabei den WLAN-AP dar und hostet einen [[MQTT]] Broker.
+Der wird über einen Remote-PC gesteuert, welcher einen einen MQTT Subscriber der Topic "SweetPicker" darstellt. Auf diesem läuft ein Pythonscript in Dauerschleife. Bei Eingang eines vordefinierten JSON-Objektes wie unten beschrieben wird eine Aktion Ausgelöst.
+
+==JSON-Objekt==
+
+  :{
+  ::"Robotaktion":
+  ::{
+  :::"Roboter":"$Robotername",
+  :::"Aktions":
+  :::[
+  ::::{
+  ::::"$Aktion":
+  ::::{//Parameter
+  ::::}
+  ::::}
+  ::::{
+  ::::"$Aktion":
+  ::::{//Parameter
+  ::::}
+  ::::}
+  :::://Mehr Aktionen
+  :::]
+  ::}
+  :}
+
+==$Roboter==
+Zwar existiert in der momentanten Variante nur ein NAO, aber sind durchaus auch Fälle denkbar in welchem mehrere Roboter ins System eingebuden werden könnten. Der aktuelle NAO hört auf den Namen "Georg".
+
+==$Aktion==
+Momentan sind 2 Aktionen vorgesehen.
+* Sprechen
+"Sprechen":"Hier kann ein beliebiger Text eingegeben werden der dann vom NAO gesprochen wird"
+* Zeigen
+"Zeigen":"Distanz":"Entfernung des Punktes vom Ursprung als Integer 0-100","Polarwinkel":"als Interger von 0-90","RotWinkel":"Lagewinkel des Blocks Integer 0-90"  
+
