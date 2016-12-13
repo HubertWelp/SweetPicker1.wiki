@@ -6,16 +6,15 @@ Der wird über einen Remote-PC gesteuert, welcher einen einen MQTT Subscriber de
       "Aktionen":
       [
           {
-              "$Aktion":{//Parameter}
-          }             
+              "$Aktion":{"ParameterKeyN":"ParameterValueN"}
+          },             
           {
-              "$Aktion":{//Parameter}
+              "$Aktion":{"ParameterKeyN":"ParameterValueN","ParameterKeyM":"ParameterValueM"}
           }
           //Mehr Aktionen
       ]
   }
-==$Roboter==
-Zwar existiert in der momentanten Variante nur ein NAO, aber sind durchaus auch Fälle denkbar in welchem mehrere Roboter ins System eingebuden werden könnten. Der aktuelle NAO hört auf den Namen "Georg".
+
 
 ==$Aktion==
 Momentan sind 2 Aktionen vorgesehen.
