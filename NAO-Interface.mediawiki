@@ -4,9 +4,9 @@ Der wird über einen Remote-PC gesteuert, welcher einen einen MQTT Subscriber de
 ==JSON-Objekt==
 Der Code
 
-[[https://github.com/HubertWelp/SweetPicker1/blob/master/ObjectPicker/Dokumentation/ImagesWiki/Json-Interface-Code.JPG]]
+[[https://github.com/HubertWelp/SweetPicker1/blob/master/ObjectPicker/Dokumentation/ImagesWiki/Json-Interface-code.JPG]]
 
-wird Abgebildet als:
+wird abgebildet als:
 
 [[https://github.com/HubertWelp/SweetPicker1/blob/master/ObjectPicker/Dokumentation/ImagesWiki/Json-Interface-Tree.JPG]]
 ==$Aktion==
