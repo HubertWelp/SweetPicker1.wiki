@@ -9,6 +9,7 @@ Als Formatierung der Schrift sollte einheitlich MediaWiki Syntax verwendet werde
 
 [[https://github.com/bjoekeldude/SweetPicker/blob/master/Dokumentation/Soft%20Grundgedanke%20Struc.JPG]]
 
+[[GUI]]
 
 [[ObjectPicker]]
 
@@ -17,69 +18,4 @@ Als Formatierung der Schrift sollte einheitlich MediaWiki Syntax verwendet werde
 [[ObjectLocalizer]]
 
 [[ImageSnapper]]
-
-=Git und GitHub=
-
-==Git Installatio==
-
-# Download von Git über Anbieter Seite
-#* Link zum Download [https://git-scm.com/download/win Git 2.10.2 64-Bit]
-# Installations exe ausführen und mit auf Installationpfad gehen und nach belieben wählen
-# Die Components im folgenden Fenster so belassen und Next klicken
-# Start Menu Folder nach beliebn erstellen oder entfallen lassen
-# PATH environment beim Standert belassen und fortfahren
-# Line ending conversions beim Standert belassen und fortfahren
-# Terminal emulator beim Standert belassen und fortfahren
-# Extra options  beim Standert belassen und fortfahren
-''Dauer in etwa 3 min.''
-
-==Git Bedienung==
-
-;Git Standert Befehle
-
-* Zugriff auf einen Ordner/Laufwerkt
-** <code> cd <Pfad></code> <br \>
-* Pfad wahl über Git
-** Beispielpfad: <code> <Laufwer>:/<Ordner>/<Ordner>/ ... </code> <br \>
-** Zu Beachten sind die "/" und nicht im Windows genutzten "\" im Pfad
-* Erstellen eines Ordners in einem Verzeichnis
-** <code> mkdir <Belibiger Name></code> <br \>
-* Mit Vim Datei öffnen und gegebenenfalls Editieren
-** <code> vim <Dateiname> </code> <br \>
-*** Das schreiben in Vim wird durch das drücken der Taste "i" ermöglicht.
-*** Zum beenden des schreibvorganges wird "esc" gedrückt.
-*** Man erhält die Möglichkeit  mit ":q" Vim die Datei zu schließen.
-*** Mit ":w" die Möglichkei sie zu Speichern, es ist ebenfalls eine Kombination aus beiden möglich ":wq". 
-* Datei im Verzeichnis erstellen
-** <code> touch <Belibiger Name mit Datei ending></code> <br \>
-* Einsicht über die in einem Verzeichnis vorhandenen Ordner
-** <code> ls </code> <br \>
-* Zur bereinigung des Bildschirms
-** <code> clear </code> <br \>
-* Initialisieren von Git in einem Verzeichnis
-** <code> git init </code> <br \>
-* Clonen eines Repos in ein Lokales Laufwerk / Ordner
-** <code> git clone <Clon-Adresse mit .git ending></code> <br \>
-* Pullen aus dem Repo
-** <code> git pull <Server> <Branch> </code> <br \>
-* Hinzufügen eines zu pushenden Files vorm Push
-** <code> git add <Datei- /Ordner- name> </code> <br \>
-* Kommentar zur Änderung der geaddeten Ordner / Dateien
-** <code> git commit -m "<Belibiger Kommentar>" <Dateiname Optional> </code> <br \>
-* Pushen in das Repo
-** <code> git push <Server> <Branch> </code> <br \>
-* Mergen abbrechen wenn nötig
-** <code> git merge --abort </code> <br \>
-* Letzte Änderung rückgänig machen
-** <code> git revert HEAD </code> <br \>
-* Einen Add aus der Push Liste entfernen
-** <code> git rm --cached <Name des adds> </code> <br \>
-
-''Die < ... > sowie der Inhalt werden durch Bedürfnisse des Nutezers ersetzt.''
-
-;Arbeitsweise mit Git
-
-[[https://github.com/bjoekeldude/SweetPicker/blob/master/Dokumentation/Arbeitsweise%20mit%20Git.JPG]] 
-
-==Git Tools==
 
