@@ -1,5 +1,3 @@
-=MQTT=
-
 [https://github.com/mqtt/mqtt.github.io/wiki]
 
 [https://www.baldengineer.com/mqtt-introduction.html MQTT]
