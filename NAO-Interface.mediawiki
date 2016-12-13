@@ -9,7 +9,8 @@ Der wird über einen Remote-PC gesteuert, welcher einen einen MQTT Subscriber de
               "$Aktion":{"ParameterKeyN":"ParameterValueN"}
           },             
           {
-              "$Aktion":{"ParameterKeyN":"ParameterValueN","ParameterKeyM":"ParameterValueM"}
+              "$Aktion":{"ParameterKeyN":"ParameterValueN",
+                         "ParameterKeyM":"ParameterValueM"}
           }
           //Mehr Aktionen
       ]
