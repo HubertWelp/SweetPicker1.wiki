@@ -1,10 +1,11 @@
-=NAO mit ROS=
-
 ==Ansprechpartner==
 
 [https://github.com/MSemelka Michael]
 
 [https://github.com/DanielSzczebiot Daniel]
+
+==Veraltet==
+[[NAO mit ROS (alt)]]
 
 ==References==
 
