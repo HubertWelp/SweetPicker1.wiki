@@ -1,4 +1,4 @@
-# [[Home]]
+[[_Home_]]
 * [[GUI]]
 * [[ImageSnapper]]
 * [[ObjectLocalizer]]
@@ -9,7 +9,7 @@
 ** [[NAO Interface]]
 ** [[Auswertung der Übergabewerte]]
 ** [[Actions]]
-# Tools
+_Tools_
 * [[Git]]
 * [[OpenCV]]
 * [[Qt]]
