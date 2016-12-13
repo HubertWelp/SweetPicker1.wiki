@@ -8,6 +8,16 @@ Als Formatierung der Schrift sollte einheitlich MediaWiki Syntax verwendet werde
 =Grundgedanke=
 
 [[https://github.com/bjoekeldude/SweetPicker/blob/master/Dokumentation/Soft%20Grundgedanke%20Struc.JPG]]
+
+
+[[ObjectPicker]]
+
+[[MQTT]]
+
+[[ObjectLocalizer]]
+
+[[ImageSnapper]]
+
 =MQTT=
 
 [https://github.com/mqtt/mqtt.github.io/wiki]
@@ -32,6 +42,7 @@ Als Formatierung der Schrift sollte einheitlich MediaWiki Syntax verwendet werde
 ==Git Bedienung==
 
 ;Git Standert Befehle
+
 * Zugriff auf einen Ordner/Laufwerkt
 ** <code> cd <Pfad></code> <br \>
 * Pfad wahl über Git
