@@ -16,7 +16,7 @@ Der wird über einen Remote-PC gesteuert, welcher einen einen MQTT Subscriber de
       ]
   }
 
-
+[[https://github.com/HubertWelp/SweetPicker1/blob/master/ObjectPicker/Dokumentation/ImagesWiki/Json-Interface-Tree.JPG]]
 ==$Aktion==
 Momentan sind 2 Aktionen vorgesehen.
 * Sprechen
