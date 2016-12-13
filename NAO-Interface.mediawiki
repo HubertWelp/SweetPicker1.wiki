@@ -1,0 +1,2 @@
+Der Nao ist über WLAN ins Netzwerk eingebunden. Der [[Raspberry PI]] stellt dabei den WLAN-AP dar und hostet einen [[MQTT]] Broker.
+Der 
