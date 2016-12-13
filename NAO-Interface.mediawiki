@@ -2,19 +2,11 @@ Der NAO ist über WLAN ins Netzwerk eingebunden. Der [[Raspberry PI]] stellt dab
 Der wird über einen Remote-PC gesteuert, welcher einen einen MQTT Subscriber der Topic "THGA/SWT/SweetPicker/Roboteraktionen/Georg" darstellt. Auf diesem läuft ein Pythonscript in Dauerschleife. Bei Eingang eines vordefinierten JSON-Objektes wie unten beschrieben wird eine Aktion Ausgelöst.
 
 ==JSON-Objekt==
-  {
-      "Aktionen":
-      [
-          {
-              "$Aktion":{"ParameterKeyN":"ParameterValueN"}
-          },             
-          {
-              "$Aktion":{"ParameterKeyN":"ParameterValueN",
-                         "ParameterKeyM":"ParameterValueM"}
-          }
-          //Mehr Aktionen
-      ]
-  }
+Der Code
+
+[[https://github.com/HubertWelp/SweetPicker1/blob/master/ObjectPicker/Dokumentation/ImagesWiki/Json-Interface-Code.JPG]]
+
+wird Abgebildet als:
 
 [[https://github.com/HubertWelp/SweetPicker1/blob/master/ObjectPicker/Dokumentation/ImagesWiki/Json-Interface-Tree.JPG]]
 ==$Aktion==
