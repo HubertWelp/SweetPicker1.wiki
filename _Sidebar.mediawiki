@@ -1,15 +1,15 @@
-[[_Home_]]
+'''[[Home]]'''
 * [[GUI]]
 * [[ImageSnapper]]
 * [[ObjectLocalizer]]
 * [[MQTT]]
 * [[ObjectPicker]]
-** [[NAO mit ROS (alt)]]
-** [[NAO mit Python (Tutorial)]]
-** [[NAO Interface]]
-** [[Auswertung der Übergabewerte]]
-** [[Actions]]
-_Tools_
+** ''[[NAO mit ROS (alt)]]''
+** ''[[NAO mit Python (Tutorial)]]''
+** ''[[NAO Interface]]''
+** ''[[Auswertung der Übergabewerte]]''
+** ''[[Actions]]''
+'''Tools'''
 * [[Git]]
 * [[OpenCV]]
 * [[Qt]]
