@@ -1,1 +1,1 @@
-Siehe [https://de.wikipedia.org/wiki/JavaScript_Object_Notation]
+Siehe https://de.wikipedia.org/wiki/JavaScript_Object_Notation
