@@ -6,7 +6,7 @@ Als Formatierung der Schrift sollte einheitlich MediaWiki Syntax verwendet werde
 [https://www.mediawiki.org/wiki/Help:Formatting/de Formatierungshilfe]
 
 =Grundgedanke=
-[[https://github.com/bjoekeldude/SweetPicker/blob/master/Dokumentation/Soft%20Grundgedanke%20Struc.JPG]]
+
 =MQTT=
 [https://github.com/mqtt/mqtt.github.io/wiki]
 
