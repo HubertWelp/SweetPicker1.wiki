@@ -71,7 +71,7 @@ Als Formatierung der Schrift sollte einheitlich MediaWiki Syntax verwendet werde
 
 ==Git Tools==
 
-=ROS=
+=NAO mit ROS=
 
 ==Ansprechpartner==
 
