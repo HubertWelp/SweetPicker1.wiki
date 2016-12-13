@@ -1,26 +1,19 @@
 Der NAO ist über WLAN ins Netzwerk eingebunden. Der [[Raspberry PI]] stellt dabei den WLAN-AP dar und hostet einen [[MQTT]] Broker.
-Der wird über einen Remote-PC gesteuert, welcher einen einen MQTT Subscriber der Topic "THGA/SweetPicker/Roboteraktionen/Georg" darstellt. Auf diesem läuft ein Pythonscript in Dauerschleife. Bei Eingang eines vordefinierten JSON-Objektes wie unten beschrieben wird eine Aktion Ausgelöst.
+Der wird über einen Remote-PC gesteuert, welcher einen einen MQTT Subscriber der Topic "THGA/SWT/SweetPicker/Roboteraktionen/Georg" darstellt. Auf diesem läuft ein Pythonscript in Dauerschleife. Bei Eingang eines vordefinierten JSON-Objektes wie unten beschrieben wird eine Aktion Ausgelöst.
 
 ==JSON-Objekt==
-
-  :{
-  ::"Aktionen":
-  ::[
-  :::{
-  :::"$Aktion":
-  :::{//Parameter
-  :::}
-  :::}
-  :::{
-  :::"$Aktion":
-  :::{//Parameter
-  :::}
-  :::}
-  ::://Mehr Aktionen
-  ::]
-  :}
-  
-
+  {
+      "Aktionen":
+      [
+          {
+              "$Aktion":{//Parameter}
+          }             
+          {
+              "$Aktion":{//Parameter}
+          }
+          //Mehr Aktionen
+      ]
+  }
 ==$Roboter==
 Zwar existiert in der momentanten Variante nur ein NAO, aber sind durchaus auch Fälle denkbar in welchem mehrere Roboter ins System eingebuden werden könnten. Der aktuelle NAO hört auf den Namen "Georg".
 
