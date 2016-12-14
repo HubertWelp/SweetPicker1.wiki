@@ -12,3 +12,5 @@ Momentan sind 2 Aktionen vorgesehen.
 * Zeigen
 "Zeigen":"Distanz":"Entfernung des Punktes vom Ursprung als Integer 0-100","Polarwinkel":"als Interger von 0-90","RotWinkel":"Lagewinkel des Blocks Integer 0-90"  
 
+[[https://github.com/HubertWelp/SweetPicker1/blob/master/ObjectPicker/Dokumentation/ImagesWiki/JSON-Objekt-Schachbrett.JPG]]
+
