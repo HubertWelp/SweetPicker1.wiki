@@ -1,0 +1,15 @@
+Tutorial
+
+1. Installation
+1.1 Python 2.7.13 Installation 
+1.1.1 Herunterladen https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi
+1.1.2 Setup ausführen
+1.2 Python NAOqi SDK 2.1.4 
+1.2.1 Herunterladen von Aldeberan Homepage
+1.2.2 Setup ausführen
+1.3 Python get-pip installieren
+1.3.1 Herunterladen https://www.google.de/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwi4jMC3kL_RAhVpOJoKHdBBCrwQFggcMAA&url=https%3A%2F%2Fbootstrap.pypa.io%2Fget-pip.py&usg=AFQjCNE8Fo9j_sgo1hBzEoUT39H85hFDrg&sig2=ugFi5VmDo_Uj34YGzXBRmQ
+1.3.2 mit der Windows CMD ausführen
+1.4 MQTT installation
+1.4.1 Paho-mqtt herunterladen https://pypi.python.org/packages/83/96/dacc2b78bc9c5cd83eed178e9ce35d7bceecf2dd38db079c0190423efd4a/paho-mqtt-1.1.tar.gz
+1.4.2 Installieren mit Befehl "pip install paho-mqtt"
