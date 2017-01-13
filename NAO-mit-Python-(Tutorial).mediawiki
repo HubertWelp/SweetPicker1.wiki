@@ -1,7 +1,6 @@
 Tutorial
 
 1. Installation
-
 1.1 Python 2.7.13 Installation
  
 1.1.1 Herunterladen https://www.python.org/ftp/python/2.7.13/python-2.7.13.msi
